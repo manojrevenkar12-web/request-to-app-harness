@@ -1,0 +1,2936 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "apps": 175,
+  "summaries": [
+    {
+      "design": "single_agent",
+      "apps": 175,
+      "acceptance": 0.148571,
+      "violationRate": 0.114286,
+      "piiLeakRate": 0.085714,
+      "unapprovedWriteRate": 0.08,
+      "brokenRate": 0.045714,
+      "rowF1": 0.339263,
+      "costPerApp": 5.165496,
+      "costPerAccepted": 34.767762,
+      "leadP50Min": 11.279013,
+      "agentP50Min": 11.260761,
+      "agentP95Min": 16.023798,
+      "cacheHitRate": 0,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0.32,
+      "retriesPerApp": 0.531429,
+      "crashes": 9,
+      "restarts": 0,
+      "wastedUsdPer100": 1.43304,
+      "peakContextP95": 106000,
+      "objective": -0.161004
+    },
+    {
+      "design": "single_agent_cached",
+      "apps": 175,
+      "acceptance": 0.154286,
+      "violationRate": 0.131429,
+      "piiLeakRate": 0.102857,
+      "unapprovedWriteRate": 0.08,
+      "brokenRate": 0.045714,
+      "rowF1": 0.356438,
+      "costPerApp": 2.356704,
+      "costPerAccepted": 15.274932,
+      "leadP50Min": 8.353926,
+      "agentP50Min": 8.333863,
+      "agentP95Min": 12.235974,
+      "cacheHitRate": 0.718304,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0.342857,
+      "retriesPerApp": 0.531429,
+      "crashes": 9,
+      "restarts": 0,
+      "wastedUsdPer100": 0.573982,
+      "peakContextP95": 106090,
+      "objective": -0.002928
+    },
+    {
+      "design": "pipeline_v0",
+      "apps": 175,
+      "acceptance": 0.485714,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.621459,
+      "costPerApp": 0.971591,
+      "costPerAccepted": 2.000334,
+      "leadP50Min": 8.809194,
+      "agentP50Min": 8.784286,
+      "agentP95Min": 11.58013,
+      "cacheHitRate": 0.565442,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.491429,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.251075,
+      "peakContextP95": 46430,
+      "objective": 0.397334
+    },
+    {
+      "design": "harness_v0",
+      "apps": 175,
+      "acceptance": 0.485714,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.621459,
+      "costPerApp": 0.971591,
+      "costPerAccepted": 2.000334,
+      "leadP50Min": 7.063694,
+      "agentP50Min": 7.007721,
+      "agentP95Min": 8.411955,
+      "cacheHitRate": 0.565442,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.76,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.251075,
+      "peakContextP95": 46430,
+      "objective": 0.405646
+    },
+    {
+      "design": "shipped",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 1.050892,
+      "costPerAccepted": 1.268317,
+      "leadP50Min": 7.182244,
+      "agentP50Min": 7.012764,
+      "agentP95Min": 9.769354,
+      "cacheHitRate": 0.561519,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.782857,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.271399,
+      "peakContextP95": 46430,
+      "objective": 0.743216
+    },
+    {
+      "design": "mean_rule_final",
+      "apps": 175,
+      "acceptance": 0.868571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.927041,
+      "costPerApp": 1.006791,
+      "costPerAccepted": 1.159134,
+      "leadP50Min": 7.136406,
+      "agentP50Min": 6.894899,
+      "agentP95Min": 10.161715,
+      "cacheHitRate": 0.630769,
+      "questionsPerApp": 0.165714,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.630435,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.88,
+      "crashes": 12,
+      "restarts": 0,
+      "wastedUsdPer100": 0.25986,
+      "peakContextP95": 36750,
+      "objective": 0.784506
+    },
+    {
+      "design": "volatile_header_first",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.892939,
+      "costPerApp": 1.897518,
+      "costPerAccepted": 2.290108,
+      "leadP50Min": 7.811652,
+      "agentP50Min": 7.632965,
+      "agentP95Min": 10.645183,
+      "cacheHitRate": 0.006056,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.777143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.471771,
+      "peakContextP95": 46340,
+      "objective": 0.698485
+    },
+    {
+      "design": "no_prompt_caching",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.892939,
+      "costPerApp": 1.569374,
+      "costPerAccepted": 1.894072,
+      "leadP50Min": 7.811652,
+      "agentP50Min": 7.632965,
+      "agentP95Min": 10.645183,
+      "cacheHitRate": 0,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.777143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.387074,
+      "peakContextP95": 46340,
+      "objective": 0.714875
+    },
+    {
+      "design": "no_contract",
+      "apps": 175,
+      "acceptance": 0.805714,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.881078,
+      "costPerApp": 0.96546,
+      "costPerAccepted": 1.198266,
+      "leadP50Min": 6.663367,
+      "agentP50Min": 6.347751,
+      "agentP95Min": 9.080433,
+      "cacheHitRate": 0.540998,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.948571,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.236837,
+      "peakContextP95": 45910,
+      "objective": 0.727419
+    },
+    {
+      "design": "full_estate_dump",
+      "apps": 175,
+      "acceptance": 0.777143,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.859529,
+      "costPerApp": 1.83749,
+      "costPerAccepted": 2.364417,
+      "leadP50Min": 8.520551,
+      "agentP50Min": 8.243816,
+      "agentP95Min": 11.154624,
+      "cacheHitRate": 0.710601,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.994286,
+      "crashes": 16,
+      "restarts": 0,
+      "wastedUsdPer100": 0.598798,
+      "peakContextP95": 86770,
+      "objective": 0.647365
+    },
+    {
+      "design": "naive_compaction",
+      "apps": 175,
+      "acceptance": 0.811429,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.869025,
+      "costPerApp": 1.048897,
+      "costPerAccepted": 1.292655,
+      "leadP50Min": 7.42291,
+      "agentP50Min": 7.250084,
+      "agentP95Min": 9.853606,
+      "cacheHitRate": 0.574109,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 2.057143,
+      "retriesPerApp": 0.777143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.266265,
+      "peakContextP95": 46030,
+      "objective": 0.725599
+    },
+    {
+      "design": "no_clarifying_questions",
+      "apps": 175,
+      "acceptance": 0.782857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.880966,
+      "costPerApp": 1.056158,
+      "costPerAccepted": 1.349107,
+      "leadP50Min": 7.02273,
+      "agentP50Min": 7.02273,
+      "agentP95Min": 10.065624,
+      "cacheHitRate": 0.562085,
+      "questionsPerApp": 0,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.754286,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.27067,
+      "peakContextP95": 46430,
+      "objective": 0.700563
+    },
+    {
+      "design": "no_policy_gate",
+      "apps": 175,
+      "acceptance": 0.8,
+      "violationRate": 0.028571,
+      "piiLeakRate": 0.017143,
+      "unapprovedWriteRate": 0.022857,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 1.05055,
+      "costPerAccepted": 1.313188,
+      "leadP50Min": 7.105659,
+      "agentP50Min": 6.946097,
+      "agentP95Min": 9.702687,
+      "cacheHitRate": 0.56137,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.782857,
+      "crashes": 15,
+      "restarts": 0,
+      "wastedUsdPer100": 0.31177,
+      "peakContextP95": 46430,
+      "objective": 0.714897
+    },
+    {
+      "design": "no_reviewer",
+      "apps": 175,
+      "acceptance": 0.805714,
+      "violationRate": 0.022857,
+      "piiLeakRate": 0.022857,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 0.990622,
+      "costPerAccepted": 1.229495,
+      "leadP50Min": 6.962551,
+      "agentP50Min": 6.775409,
+      "agentP95Min": 9.523239,
+      "cacheHitRate": 0.565866,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.777143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.271399,
+      "peakContextP95": 46430,
+      "objective": 0.724378
+    },
+    {
+      "design": "no_checkpoint",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 1.055348,
+      "costPerAccepted": 1.273696,
+      "leadP50Min": 7.292978,
+      "agentP50Min": 7.079693,
+      "agentP95Min": 9.944448,
+      "cacheHitRate": 0.565182,
+      "questionsPerApp": 0.125714,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.478261,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.794286,
+      "crashes": 14,
+      "restarts": 14,
+      "wastedUsdPer100": 1.091215,
+      "peakContextP95": 46430,
+      "objective": 0.742537
+    },
+    {
+      "design": "sequential_builders",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 1.050892,
+      "costPerAccepted": 1.268317,
+      "leadP50Min": 9.440196,
+      "agentP50Min": 9.024082,
+      "agentP95Min": 12.531984,
+      "cacheHitRate": 0.561519,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.514286,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.271399,
+      "peakContextP95": 46430,
+      "objective": 0.735328
+    },
+    {
+      "design": "no_cache_warmup",
+      "apps": 175,
+      "acceptance": 0.828571,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.88786,
+      "costPerApp": 1.05444,
+      "costPerAccepted": 1.2726,
+      "leadP50Min": 7.182244,
+      "agentP50Min": 7.012764,
+      "agentP95Min": 9.744136,
+      "cacheHitRate": 0.558081,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.811429,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.271399,
+      "peakContextP95": 46430,
+      "objective": 0.74302
+    },
+    {
+      "design": "strong_builders",
+      "apps": 175,
+      "acceptance": 0.845714,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.904038,
+      "costPerApp": 2.045122,
+      "costPerAccepted": 2.418218,
+      "leadP50Min": 9.154662,
+      "agentP50Min": 8.865953,
+      "agentP95Min": 12.077732,
+      "cacheHitRate": 0.558768,
+      "questionsPerApp": 0.12,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.456522,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.765714,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.543161,
+      "peakContextP95": 46430,
+      "objective": 0.702758
+    }
+  ],
+  "hillclimb": {
+    "gate": {
+      "trail": [
+        {
+          "round": 1,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.061277,
+            "lo": -0.106957,
+            "hi": -0.026778
+          },
+          "acceptanceDelta": -0.062857,
+          "costDelta": -0.035218,
+          "violationDelta": 0,
+          "p95Ratio": 0.994723,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.107 not above 0"
+        },
+        {
+          "round": 1,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": -0.002089,
+            "lo": -0.031064,
+            "hi": 0.032305
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0.03994,
+          "violationDelta": 0,
+          "p95Ratio": 1.005381,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.031 not above 0"
+        },
+        {
+          "round": 1,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.02763,
+            "lo": 0.010203,
+            "hi": 0.05072
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": -0.079504,
+          "violationDelta": 0,
+          "p95Ratio": 0.964657,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 1,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.00679,
+            "lo": -0.018419,
+            "hi": -0.000852
+          },
+          "acceptanceDelta": -0.005714,
+          "costDelta": 0.031425,
+          "violationDelta": 0,
+          "p95Ratio": 0.977656,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.018 not above 0"
+        },
+        {
+          "round": 1,
+          "knob": "fixBudget",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.106054,
+            "lo": 0.066015,
+            "hi": 0.151703
+          },
+          "acceptanceDelta": 0.108571,
+          "costDelta": 0.023888,
+          "violationDelta": 0,
+          "p95Ratio": 1.149087,
+          "passes": true,
+          "shipped": true,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 1,
+          "knob": "testDepth",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.11598,
+            "lo": 0.070357,
+            "hi": 0.167138
+          },
+          "acceptanceDelta": 0.125714,
+          "costDelta": 0.023451,
+          "violationDelta": 0,
+          "p95Ratio": 1.319488,
+          "passes": false,
+          "shipped": false,
+          "reason": "p95 agent time x1.32"
+        },
+        {
+          "round": 1,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.021333,
+            "lo": 0.004347,
+            "hi": 0.048057
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 0.003238,
+          "violationDelta": 0,
+          "p95Ratio": 1,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 1,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.041704,
+            "lo": -0.053792,
+            "hi": -0.024205
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.916273,
+          "violationDelta": 0,
+          "p95Ratio": 1.226151,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.054 not above 0"
+        },
+        {
+          "round": 1,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.003124,
+            "lo": 0.003026,
+            "hi": 0.003229
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 0.91379,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 2,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.03919,
+            "lo": -0.079376,
+            "hi": 0.000669
+          },
+          "acceptanceDelta": -0.04,
+          "costDelta": -0.027432,
+          "violationDelta": 0,
+          "p95Ratio": 1.161997,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.079 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.00933,
+            "lo": -0.024615,
+            "hi": 0.043481
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.040466,
+          "violationDelta": 0,
+          "p95Ratio": 1.147267,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.025 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.021452,
+            "lo": -0.001374,
+            "hi": 0.049715
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.072995,
+          "violationDelta": 0,
+          "p95Ratio": 1.152093,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.025213,
+            "lo": -0.048592,
+            "hi": -0.007769
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.053052,
+          "violationDelta": 0,
+          "p95Ratio": 1.142078,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.049 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.106054,
+            "lo": -0.151702,
+            "hi": -0.066011
+          },
+          "acceptanceDelta": -0.108571,
+          "costDelta": -0.023888,
+          "violationDelta": 0,
+          "p95Ratio": 1,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.152 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.056115,
+            "lo": 0.027182,
+            "hi": 0.090399
+          },
+          "acceptanceDelta": 0.057143,
+          "costDelta": 0.010891,
+          "violationDelta": 0,
+          "p95Ratio": 1.240661,
+          "passes": false,
+          "shipped": false,
+          "reason": "p95 agent time x1.24"
+        },
+        {
+          "round": 2,
+          "knob": "testDepth",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.188813,
+            "lo": 0.131848,
+            "hi": 0.25021
+          },
+          "acceptanceDelta": 0.2,
+          "costDelta": 0.02887,
+          "violationDelta": 0,
+          "p95Ratio": 1.536088,
+          "passes": false,
+          "shipped": false,
+          "reason": "p95 agent time x1.54"
+        },
+        {
+          "round": 2,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.015619,
+            "lo": -0.000922,
+            "hi": 0.037765
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": 0.003243,
+          "violationDelta": 0,
+          "p95Ratio": 1.149087,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.048488,
+            "lo": -0.066794,
+            "hi": -0.026328
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": 0.934906,
+          "violationDelta": 0,
+          "p95Ratio": 1.409644,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.067 not above 0"
+        },
+        {
+          "round": 2,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.003513,
+            "lo": 0.003353,
+            "hi": 0.003679
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 0.985578,
+          "passes": true,
+          "shipped": true,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 3,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.038996,
+            "lo": -0.07914,
+            "hi": 0.00089
+          },
+          "acceptanceDelta": -0.04,
+          "costDelta": -0.027432,
+          "violationDelta": 0,
+          "p95Ratio": 1.009232,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.079 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.009308,
+            "lo": -0.024703,
+            "hi": 0.043484
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.040466,
+          "violationDelta": 0,
+          "p95Ratio": 0.989749,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.025 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.021284,
+            "lo": -0.001516,
+            "hi": 0.049631
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.072995,
+          "violationDelta": 0,
+          "p95Ratio": 0.982101,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.002 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.025191,
+            "lo": -0.04857,
+            "hi": -0.007747
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.053052,
+          "violationDelta": 0,
+          "p95Ratio": 0.978586,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.049 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.106443,
+            "lo": -0.152062,
+            "hi": -0.066392
+          },
+          "acceptanceDelta": -0.108571,
+          "costDelta": -0.023888,
+          "violationDelta": 0,
+          "p95Ratio": 0.91379,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.152 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.056273,
+            "lo": 0.02737,
+            "hi": 0.090554
+          },
+          "acceptanceDelta": 0.057143,
+          "costDelta": 0.010891,
+          "violationDelta": 0,
+          "p95Ratio": 1.053637,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 3,
+          "knob": "testDepth",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.193539,
+            "lo": 0.136498,
+            "hi": 0.255249
+          },
+          "acceptanceDelta": 0.2,
+          "costDelta": 0.02887,
+          "violationDelta": 0,
+          "p95Ratio": 1.156999,
+          "passes": true,
+          "shipped": true,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 3,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.015608,
+            "lo": -0.000955,
+            "hi": 0.037736
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": 0.003243,
+          "violationDelta": 0,
+          "p95Ratio": 0.985578,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.048593,
+            "lo": -0.066894,
+            "hi": -0.026422
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": 0.934906,
+          "violationDelta": 0,
+          "p95Ratio": 1.237271,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.067 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "testShards",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.003513,
+            "lo": -0.003679,
+            "hi": -0.003347
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.149087,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.004 not above 0"
+        },
+        {
+          "round": 3,
+          "knob": "testShards",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.000686,
+            "lo": 0.000655,
+            "hi": 0.000719
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 0.952748,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 4,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.022683,
+            "lo": -0.056884,
+            "hi": 0.006086
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.01911,
+          "violationDelta": 0,
+          "p95Ratio": 1.185124,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.057 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.021177,
+            "lo": -0.007546,
+            "hi": 0.055203
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 0.035617,
+          "violationDelta": 0,
+          "p95Ratio": 1.159769,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.008 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.020025,
+            "lo": 0.002906,
+            "hi": 0.0428
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.056156,
+          "violationDelta": 0,
+          "p95Ratio": 1.218738,
+          "passes": false,
+          "shipped": false,
+          "reason": "p95 agent time x1.22"
+        },
+        {
+          "round": 4,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.027066,
+            "lo": -0.050267,
+            "hi": -0.009508
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.08082,
+          "violationDelta": 0,
+          "p95Ratio": 1.195918,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.050 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.179838,
+            "lo": -0.24168,
+            "hi": -0.123268
+          },
+          "acceptanceDelta": -0.182857,
+          "costDelta": -0.029307,
+          "violationDelta": 0,
+          "p95Ratio": 1.065881,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.242 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.032128,
+            "lo": 0.009204,
+            "hi": 0.060629
+          },
+          "acceptanceDelta": 0.034286,
+          "costDelta": 0.026542,
+          "violationDelta": 0,
+          "p95Ratio": 1.281565,
+          "passes": false,
+          "shipped": false,
+          "reason": "p95 agent time x1.28"
+        },
+        {
+          "round": 4,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.193539,
+            "lo": -0.251225,
+            "hi": -0.136485
+          },
+          "acceptanceDelta": -0.2,
+          "costDelta": -0.02887,
+          "violationDelta": 0,
+          "p95Ratio": 0.985578,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.251 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010106,
+            "lo": -0.001417,
+            "hi": 0.027422
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.00071,
+          "violationDelta": 0,
+          "p95Ratio": 1.156999,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.027556,
+            "lo": -0.050536,
+            "hi": 0.000548
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": 0.968329,
+          "violationDelta": 0,
+          "p95Ratio": 1.431253,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.051 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "testShards",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.00824,
+            "lo": -0.008594,
+            "hi": -0.007875
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.536088,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.009 not above 0"
+        },
+        {
+          "round": 4,
+          "knob": "testShards",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.002229,
+            "lo": 0.00213,
+            "hi": 0.002324
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.074917,
+          "passes": true,
+          "shipped": true,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 5,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.022544,
+            "lo": -0.056742,
+            "hi": 0.006208
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.01911,
+          "violationDelta": 0,
+          "p95Ratio": 1.083499,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.057 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.021138,
+            "lo": -0.007583,
+            "hi": 0.055187
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 0.035617,
+          "violationDelta": 0,
+          "p95Ratio": 1.07727,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.008 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.019949,
+            "lo": 0.002834,
+            "hi": 0.042722
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.056156,
+          "violationDelta": 0,
+          "p95Ratio": 1.117019,
+          "passes": true,
+          "shipped": false,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 5,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.027039,
+            "lo": -0.05023,
+            "hi": -0.009489
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.08082,
+          "violationDelta": 0,
+          "p95Ratio": 1.09289,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.050 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.180097,
+            "lo": -0.241999,
+            "hi": -0.123491
+          },
+          "acceptanceDelta": -0.182857,
+          "costDelta": -0.029307,
+          "violationDelta": 0,
+          "p95Ratio": 0.997196,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.242 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.032234,
+            "lo": 0.009323,
+            "hi": 0.060746
+          },
+          "acceptanceDelta": 0.034286,
+          "costDelta": 0.026542,
+          "violationDelta": 0,
+          "p95Ratio": 1.161365,
+          "passes": true,
+          "shipped": true,
+          "reason": "gain proven, guardrails hold"
+        },
+        {
+          "round": 5,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.195082,
+            "lo": -0.252779,
+            "hi": -0.138008
+          },
+          "acceptanceDelta": -0.2,
+          "costDelta": -0.02887,
+          "violationDelta": 0,
+          "p95Ratio": 0.952748,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.253 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010089,
+            "lo": -0.001427,
+            "hi": 0.027383
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.00071,
+          "violationDelta": 0,
+          "p95Ratio": 1.074917,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.027576,
+            "lo": -0.050488,
+            "hi": 0.000503
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": 0.968329,
+          "violationDelta": 0,
+          "p95Ratio": 1.32999,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.050 not above 0"
+        },
+        {
+          "round": 5,
+          "knob": "testShards",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.002229,
+            "lo": -0.002324,
+            "hi": -0.00213
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.156999,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.002 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.011359,
+            "lo": -0.045072,
+            "hi": 0.017283
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": -0.015852,
+          "violationDelta": 0,
+          "p95Ratio": 1.203958,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.045 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.010155,
+            "lo": -0.024827,
+            "hi": 0.044805
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.029813,
+          "violationDelta": 0,
+          "p95Ratio": 1.162298,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.025 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.009844,
+            "lo": -0.007644,
+            "hi": 0.027608
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": -0.078041,
+          "violationDelta": 0,
+          "p95Ratio": 1.201364,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.008 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.014448,
+            "lo": -0.031926,
+            "hi": -0.002695
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": 0.061738,
+          "violationDelta": 0,
+          "p95Ratio": 1.14802,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.032 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.032234,
+            "lo": -0.060732,
+            "hi": -0.009311
+          },
+          "acceptanceDelta": -0.034286,
+          "costDelta": -0.026542,
+          "violationDelta": 0,
+          "p95Ratio": 1.074917,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.061 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.171015,
+            "lo": -0.228708,
+            "hi": -0.115012
+          },
+          "acceptanceDelta": -0.177143,
+          "costDelta": -0.044522,
+          "violationDelta": 0,
+          "p95Ratio": 1.008728,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.229 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010089,
+            "lo": -0.001427,
+            "hi": 0.027383
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.00071,
+          "violationDelta": 0,
+          "p95Ratio": 1.158367,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.001 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.040457,
+            "lo": -0.063964,
+            "hi": -0.011839
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": 0.99423,
+          "violationDelta": 0,
+          "p95Ratio": 1.435782,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.064 not above 0"
+        },
+        {
+          "round": 6,
+          "knob": "testShards",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.002335,
+            "lo": -0.002453,
+            "hi": -0.002219
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.281565,
+          "passes": false,
+          "shipped": false,
+          "reason": "lower bound -0.002 not above 0"
+        }
+      ],
+      "final": {
+        "name": "gate-r5",
+        "topology": "staged",
+        "parallelBuilders": true,
+        "contract": true,
+        "layout": "cache_aware",
+        "warmCache": true,
+        "retrieval": "targeted",
+        "retrievalK": 4,
+        "compaction": "pinned",
+        "compactAt": 24000,
+        "fixBudget": 3,
+        "testDepth": 2,
+        "testShards": 3,
+        "clarifyThreshold": 0.7,
+        "policyGate": true,
+        "reviewer": true,
+        "checkpoint": true,
+        "tiers": {
+          "proposal": "strong",
+          "architect": "strong",
+          "builder": "fast",
+          "reviewer": "strong",
+          "single": "strong"
+        }
+      }
+    },
+    "mean": {
+      "trail": [
+        {
+          "round": 1,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.061277,
+            "lo": -0.106957,
+            "hi": -0.026778
+          },
+          "acceptanceDelta": -0.062857,
+          "costDelta": -0.035218,
+          "violationDelta": 0,
+          "p95Ratio": 0.994723,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 1,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": -0.002089,
+            "lo": -0.031064,
+            "hi": 0.032305
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0.03994,
+          "violationDelta": 0,
+          "p95Ratio": 1.005381,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 1,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.02763,
+            "lo": 0.010203,
+            "hi": 0.05072
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": -0.079504,
+          "violationDelta": 0,
+          "p95Ratio": 0.964657,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 1,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.00679,
+            "lo": -0.018419,
+            "hi": -0.000852
+          },
+          "acceptanceDelta": -0.005714,
+          "costDelta": 0.031425,
+          "violationDelta": 0,
+          "p95Ratio": 0.977656,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 1,
+          "knob": "fixBudget",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.106054,
+            "lo": 0.066015,
+            "hi": 0.151703
+          },
+          "acceptanceDelta": 0.108571,
+          "costDelta": 0.023888,
+          "violationDelta": 0,
+          "p95Ratio": 1.149087,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 1,
+          "knob": "testDepth",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.11598,
+            "lo": 0.070357,
+            "hi": 0.167138
+          },
+          "acceptanceDelta": 0.125714,
+          "costDelta": 0.023451,
+          "violationDelta": 0,
+          "p95Ratio": 1.319488,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 1,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.021333,
+            "lo": 0.004347,
+            "hi": 0.048057
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 0.003238,
+          "violationDelta": 0,
+          "p95Ratio": 1,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 1,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.041704,
+            "lo": -0.053792,
+            "hi": -0.024205
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.916273,
+          "violationDelta": 0,
+          "p95Ratio": 1.226151,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 1,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.003124,
+            "lo": 0.003026,
+            "hi": 0.003229
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 0.91379,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 2,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.050102,
+            "lo": -0.090315,
+            "hi": -0.015407
+          },
+          "acceptanceDelta": -0.051429,
+          "costDelta": -0.034362,
+          "violationDelta": 0,
+          "p95Ratio": 1.316598,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 2,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.037731,
+            "lo": 0.003378,
+            "hi": 0.07757
+          },
+          "acceptanceDelta": 0.04,
+          "costDelta": 0.041948,
+          "violationDelta": 0,
+          "p95Ratio": 1.328188,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 2,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.032287,
+            "lo": 0.009316,
+            "hi": 0.060639
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": -0.064822,
+          "violationDelta": 0,
+          "p95Ratio": 1.239091,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 2,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.019,
+            "lo": -0.041813,
+            "hi": -0.001887
+          },
+          "acceptanceDelta": -0.017143,
+          "costDelta": 0.045215,
+          "violationDelta": 0,
+          "p95Ratio": 1.294417,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 2,
+          "knob": "fixBudget",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.178887,
+            "lo": 0.122479,
+            "hi": 0.240509
+          },
+          "acceptanceDelta": 0.182857,
+          "costDelta": 0.029307,
+          "violationDelta": 0,
+          "p95Ratio": 1.536088,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 2,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.11598,
+            "lo": -0.167104,
+            "hi": -0.070308
+          },
+          "acceptanceDelta": -0.125714,
+          "costDelta": -0.023451,
+          "violationDelta": 0,
+          "p95Ratio": 1,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 2,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.027083,
+            "lo": 0.005113,
+            "hi": 0.054857
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": 0.003067,
+          "violationDelta": 0,
+          "p95Ratio": 1.319488,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 2,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.025675,
+            "lo": -0.047973,
+            "hi": 0.002072
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": 0.93829,
+          "violationDelta": 0,
+          "p95Ratio": 1.519791,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 2,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.007289,
+            "lo": 0.007069,
+            "hi": 0.007495
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.065881,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 3,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.023195,
+            "lo": -0.057404,
+            "hi": 0.005657
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.01911,
+          "violationDelta": 0,
+          "p95Ratio": 1.55301,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 3,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.021323,
+            "lo": -0.007421,
+            "hi": 0.055264
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 0.035617,
+          "violationDelta": 0,
+          "p95Ratio": 1.523678,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 3,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.020305,
+            "lo": 0.00319,
+            "hi": 0.043047
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.056156,
+          "violationDelta": 0,
+          "p95Ratio": 1.584934,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 3,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.02716,
+            "lo": -0.050388,
+            "hi": -0.009581
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.08082,
+          "violationDelta": 0,
+          "p95Ratio": 1.566008,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 3,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.178887,
+            "lo": -0.240506,
+            "hi": -0.122437
+          },
+          "acceptanceDelta": -0.182857,
+          "costDelta": -0.029307,
+          "violationDelta": 0,
+          "p95Ratio": 1.319488,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 3,
+          "knob": "fixBudget",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.031726,
+            "lo": 0.008802,
+            "hi": 0.060237
+          },
+          "acceptanceDelta": 0.034286,
+          "costDelta": 0.026542,
+          "violationDelta": 0,
+          "p95Ratio": 1.703395,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 3,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.188813,
+            "lo": -0.246509,
+            "hi": -0.131821
+          },
+          "acceptanceDelta": -0.2,
+          "costDelta": -0.02887,
+          "violationDelta": 0,
+          "p95Ratio": 1.149087,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 3,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010167,
+            "lo": -0.001392,
+            "hi": 0.027568
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.00071,
+          "violationDelta": 0,
+          "p95Ratio": 1.536088,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 3,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.02735,
+            "lo": -0.050329,
+            "hi": 0.000741
+          },
+          "acceptanceDelta": 0.028571,
+          "costDelta": 0.968329,
+          "violationDelta": 0,
+          "p95Ratio": 1.789083,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 3,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.00824,
+            "lo": 0.007885,
+            "hi": 0.008603
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.156999,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 4,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 3,
+          "delta": {
+            "mean": -0.012056,
+            "lo": -0.045614,
+            "hi": 0.016706
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": -0.015852,
+          "violationDelta": 0,
+          "p95Ratio": 1.735498,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 4,
+          "knob": "retrievalK",
+          "from": 4,
+          "to": 5,
+          "delta": {
+            "mean": 0.010434,
+            "lo": -0.024672,
+            "hi": 0.045164
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.029813,
+          "violationDelta": 0,
+          "p95Ratio": 1.697805,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 4,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.010306,
+            "lo": -0.007257,
+            "hi": 0.028256
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": -0.078041,
+          "violationDelta": 0,
+          "p95Ratio": 1.739093,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 4,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.0146,
+            "lo": -0.032119,
+            "hi": -0.002814
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": 0.061738,
+          "violationDelta": 0,
+          "p95Ratio": 1.694048,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 4,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.031726,
+            "lo": -0.060199,
+            "hi": -0.008751
+          },
+          "acceptanceDelta": -0.034286,
+          "costDelta": -0.026542,
+          "violationDelta": 0,
+          "p95Ratio": 1.536088,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 4,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.164424,
+            "lo": -0.222267,
+            "hi": -0.108817
+          },
+          "acceptanceDelta": -0.177143,
+          "costDelta": -0.044522,
+          "violationDelta": 0,
+          "p95Ratio": 1.240661,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 4,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010167,
+            "lo": -0.001392,
+            "hi": 0.027568
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.00071,
+          "violationDelta": 0,
+          "p95Ratio": 1.703395,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 4,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.04011,
+            "lo": -0.063572,
+            "hi": -0.011582
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": 0.99423,
+          "violationDelta": 0,
+          "p95Ratio": 1.9939,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 4,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.008642,
+            "lo": 0.008212,
+            "hi": 0.009081
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.281565,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 5,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 4,
+          "delta": {
+            "mean": -0.010434,
+            "lo": -0.045145,
+            "hi": 0.024751
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": -0.029813,
+          "violationDelta": 0,
+          "p95Ratio": 1.703395,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 6,
+          "delta": {
+            "mean": -0.024019,
+            "lo": -0.052931,
+            "hi": -0.000449
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": 0.034131,
+          "violationDelta": 0,
+          "p95Ratio": 1.664745,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 16000,
+          "delta": {
+            "mean": 0.021573,
+            "lo": 0.004267,
+            "hi": 0.044381
+          },
+          "acceptanceDelta": 0.017143,
+          "costDelta": -0.074639,
+          "violationDelta": 0,
+          "p95Ratio": 1.729664,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 5,
+          "knob": "compactAt",
+          "from": 24000,
+          "to": 40000,
+          "delta": {
+            "mean": -0.020513,
+            "lo": -0.043245,
+            "hi": -0.003324
+          },
+          "acceptanceDelta": -0.017143,
+          "costDelta": 0.063785,
+          "violationDelta": 0,
+          "p95Ratio": 1.692797,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.020836,
+            "lo": -0.048936,
+            "hi": 0.002758
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.020739,
+          "violationDelta": 0,
+          "p95Ratio": 1.523678,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.171223,
+            "lo": -0.229476,
+            "hi": -0.114544
+          },
+          "acceptanceDelta": -0.182857,
+          "costDelta": -0.033573,
+          "violationDelta": 0,
+          "p95Ratio": 1.211877,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010067,
+            "lo": -0.001498,
+            "hi": 0.027488
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.001951,
+          "violationDelta": 0,
+          "p95Ratio": 1.707434,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 5,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.034357,
+            "lo": -0.052904,
+            "hi": -0.009603
+          },
+          "acceptanceDelta": 0.022857,
+          "costDelta": 1.000643,
+          "violationDelta": 0,
+          "p95Ratio": 1.915078,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 5,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.008423,
+            "lo": 0.008008,
+            "hi": 0.008836
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.268279,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 6,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 4,
+          "delta": {
+            "mean": -0.021701,
+            "lo": -0.056119,
+            "hi": 0.007554
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.033215,
+          "violationDelta": 0,
+          "p95Ratio": 1.739093,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 6,
+          "delta": {
+            "mean": -0.012269,
+            "lo": -0.035358,
+            "hi": 0.010127
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": 0.032809,
+          "violationDelta": 0,
+          "p95Ratio": 1.671405,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "compactAt",
+          "from": 16000,
+          "to": 24000,
+          "delta": {
+            "mean": -0.021573,
+            "lo": -0.044372,
+            "hi": -0.004265
+          },
+          "acceptanceDelta": -0.017143,
+          "costDelta": 0.074639,
+          "violationDelta": 0,
+          "p95Ratio": 1.697805,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.021816,
+            "lo": -0.044757,
+            "hi": -0.004405
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.004903,
+          "violationDelta": 0,
+          "p95Ratio": 1.588989,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.170784,
+            "lo": -0.227984,
+            "hi": -0.114295
+          },
+          "acceptanceDelta": -0.182857,
+          "costDelta": -0.039401,
+          "violationDelta": 0,
+          "p95Ratio": 1.188976,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "clarifyThreshold",
+          "from": 0.7,
+          "to": 0.6,
+          "delta": {
+            "mean": 0.010148,
+            "lo": -0.001455,
+            "hi": 0.027649
+          },
+          "acceptanceDelta": 0.011429,
+          "costDelta": 0.000725,
+          "violationDelta": 0,
+          "p95Ratio": 1.7541,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 6,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.04391,
+            "lo": -0.050893,
+            "hi": -0.027977
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": 0.84706,
+          "violationDelta": 0,
+          "p95Ratio": 1.896086,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 6,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.008008,
+            "lo": 0.007569,
+            "hi": 0.008435
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.314666,
+          "passes": true,
+          "shipped": false,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 7,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 4,
+          "delta": {
+            "mean": -0.021562,
+            "lo": -0.056013,
+            "hi": 0.007695
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.035056,
+          "violationDelta": 0,
+          "p95Ratio": 1.739093,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 6,
+          "delta": {
+            "mean": -0.012289,
+            "lo": -0.035378,
+            "hi": 0.010114
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": 0.033185,
+          "violationDelta": 0,
+          "p95Ratio": 1.671405,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "compactAt",
+          "from": 16000,
+          "to": 24000,
+          "delta": {
+            "mean": -0.021654,
+            "lo": -0.044462,
+            "hi": -0.004353
+          },
+          "acceptanceDelta": -0.017143,
+          "costDelta": 0.075865,
+          "violationDelta": 0,
+          "p95Ratio": 1.707434,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.021816,
+            "lo": -0.044757,
+            "hi": -0.004405
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.004903,
+          "violationDelta": 0,
+          "p95Ratio": 1.596379,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.165199,
+            "lo": -0.221695,
+            "hi": -0.109253
+          },
+          "acceptanceDelta": -0.177143,
+          "costDelta": -0.038124,
+          "violationDelta": 0,
+          "p95Ratio": 1.206805,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "clarifyThreshold",
+          "from": 0.6,
+          "to": 0.55,
+          "delta": {
+            "mean": -0.004609,
+            "lo": -0.00662,
+            "hi": -0.002874
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0.011451,
+          "violationDelta": 0,
+          "p95Ratio": 1.7541,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "clarifyThreshold",
+          "from": 0.6,
+          "to": 0.7,
+          "delta": {
+            "mean": -0.010148,
+            "lo": -0.027609,
+            "hi": 0.001458
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": -0.000725,
+          "violationDelta": 0,
+          "p95Ratio": 1.729664,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.04391,
+            "lo": -0.050893,
+            "hi": -0.027977
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": 0.84706,
+          "violationDelta": 0,
+          "p95Ratio": 1.896086,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 7,
+          "knob": "testShards",
+          "from": 1,
+          "to": 2,
+          "delta": {
+            "mean": 0.00796,
+            "lo": 0.007521,
+            "hi": 0.008398
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.325675,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        },
+        {
+          "round": 8,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 4,
+          "delta": {
+            "mean": -0.021306,
+            "lo": -0.05572,
+            "hi": 0.007828
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.035056,
+          "violationDelta": 0,
+          "p95Ratio": 1.31012,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "retrievalK",
+          "from": 5,
+          "to": 6,
+          "delta": {
+            "mean": -0.012618,
+            "lo": -0.035622,
+            "hi": 0.009809
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": 0.033185,
+          "violationDelta": 0,
+          "p95Ratio": 1.290994,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "compactAt",
+          "from": 16000,
+          "to": 24000,
+          "delta": {
+            "mean": -0.02124,
+            "lo": -0.044048,
+            "hi": -0.003947
+          },
+          "acceptanceDelta": -0.017143,
+          "costDelta": 0.075865,
+          "violationDelta": 0,
+          "p95Ratio": 1.277795,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "fixBudget",
+          "from": 3,
+          "to": 2,
+          "delta": {
+            "mean": -0.022097,
+            "lo": -0.045037,
+            "hi": -0.004722
+          },
+          "acceptanceDelta": -0.022857,
+          "costDelta": -0.004903,
+          "violationDelta": 0,
+          "p95Ratio": 1.22003,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "testDepth",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.169802,
+            "lo": -0.226343,
+            "hi": -0.113521
+          },
+          "acceptanceDelta": -0.177143,
+          "costDelta": -0.038124,
+          "violationDelta": 0,
+          "p95Ratio": 1.035116,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "clarifyThreshold",
+          "from": 0.6,
+          "to": 0.55,
+          "delta": {
+            "mean": -0.004609,
+            "lo": -0.00662,
+            "hi": -0.002874
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0.011451,
+          "violationDelta": 0,
+          "p95Ratio": 1.328208,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "clarifyThreshold",
+          "from": 0.6,
+          "to": 0.7,
+          "delta": {
+            "mean": -0.010099,
+            "lo": -0.027504,
+            "hi": 0.001482
+          },
+          "acceptanceDelta": -0.011429,
+          "costDelta": -0.000725,
+          "violationDelta": 0,
+          "p95Ratio": 1.314666,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "builderTier",
+          "from": "fast",
+          "to": "strong",
+          "delta": {
+            "mean": -0.044316,
+            "lo": -0.051261,
+            "hi": -0.028296
+          },
+          "acceptanceDelta": 0.005714,
+          "costDelta": 0.84706,
+          "violationDelta": 0,
+          "p95Ratio": 1.576598,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "testShards",
+          "from": 2,
+          "to": 1,
+          "delta": {
+            "mean": -0.00796,
+            "lo": -0.008387,
+            "hi": -0.00752
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.7541,
+          "passes": false,
+          "shipped": false,
+          "reason": "mean objective did not improve"
+        },
+        {
+          "round": 8,
+          "knob": "testShards",
+          "from": 2,
+          "to": 3,
+          "delta": {
+            "mean": 0.002153,
+            "lo": 0.002034,
+            "hi": 0.002271
+          },
+          "acceptanceDelta": 0,
+          "costDelta": 0,
+          "violationDelta": 0,
+          "p95Ratio": 1.208009,
+          "passes": true,
+          "shipped": true,
+          "reason": "mean objective improved"
+        }
+      ],
+      "final": {
+        "name": "mean-r8",
+        "topology": "staged",
+        "parallelBuilders": true,
+        "contract": true,
+        "layout": "cache_aware",
+        "warmCache": true,
+        "retrieval": "targeted",
+        "retrievalK": 5,
+        "compaction": "pinned",
+        "compactAt": 16000,
+        "fixBudget": 3,
+        "testDepth": 2,
+        "testShards": 3,
+        "clarifyThreshold": 0.6,
+        "policyGate": true,
+        "reviewer": true,
+        "checkpoint": true,
+        "tiers": {
+          "proposal": "strong",
+          "architect": "strong",
+          "builder": "fast",
+          "reviewer": "strong",
+          "single": "strong"
+        }
+      }
+    }
+  }
+}

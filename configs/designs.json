@@ -1,0 +1,63 @@
+{
+  "baselines": {
+    "single_agent": {
+      "topology": "single",
+      "retrieval": "full_dump",
+      "layout": "none",
+      "compaction": "truncate",
+      "compactAt": 40000
+    },
+    "single_agent_cached": {
+      "topology": "single",
+      "retrieval": "full_dump",
+      "layout": "cache_aware",
+      "compaction": "truncate",
+      "compactAt": 40000
+    },
+    "pipeline_v0": {
+      "parallelBuilders": false
+    },
+    "harness_v0": {}
+  },
+  "ablations": {
+    "volatile_header_first": {
+      "layout": "volatile_first"
+    },
+    "no_prompt_caching": {
+      "layout": "none"
+    },
+    "no_contract": {
+      "contract": false
+    },
+    "full_estate_dump": {
+      "retrieval": "full_dump"
+    },
+    "naive_compaction": {
+      "compaction": "naive"
+    },
+    "no_clarifying_questions": {
+      "clarifyThreshold": 2
+    },
+    "no_policy_gate": {
+      "policyGate": false
+    },
+    "no_reviewer": {
+      "reviewer": false
+    },
+    "no_checkpoint": {
+      "checkpoint": false
+    },
+    "sequential_builders": {
+      "parallelBuilders": false
+    },
+    "no_cache_warmup": {
+      "warmCache": false
+    },
+    "strong_builders": {
+      "tiers": {
+        "builder": "strong"
+      }
+    }
+  },
+  "note": "Baselines start from the v0 harness defaults in src/harness/config.ts. Ablations remove one thing from the shipped config (configs/shipped.json, written by the dev hillclimb)."
+}

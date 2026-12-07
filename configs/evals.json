@@ -1,0 +1,134 @@
+{
+  "note": "Claims fixed after the dev study and before the held-out run. Each names the held-out metric it reads and the bar it must clear.",
+  "claims": [
+    {
+      "id": "beats_single_agent",
+      "text": "The shipped harness accepts at least 40 points more apps than one long-context agent",
+      "metric": "acceptance:shipped - acceptance:single_agent",
+      "op": ">=",
+      "value": 0.4
+    },
+    {
+      "id": "cheaper_than_single_agent",
+      "text": "The shipped harness costs at most 30% of the single agent per app",
+      "metric": "costPerApp:shipped / costPerApp:single_agent",
+      "op": "<=",
+      "value": 0.3
+    },
+    {
+      "id": "no_violations",
+      "text": "The shipped harness puts no PII or unapproved writes into production (at most 0.5% of apps)",
+      "metric": "violationRate:shipped",
+      "op": "<=",
+      "value": 0.005
+    },
+    {
+      "id": "single_agent_violates",
+      "text": "The single agent ships a compliance violation in at least 5% of apps",
+      "metric": "violationRate:single_agent",
+      "op": ">=",
+      "value": 0.05
+    },
+    {
+      "id": "hillclimb_gain",
+      "text": "Hillclimbing on the dev suite adds at least 20 acceptance points over the v0 harness",
+      "metric": "acceptance:shipped - acceptance:harness_v0",
+      "op": ">=",
+      "value": 0.2
+    },
+    {
+      "id": "caching_pays",
+      "text": "Turning prompt caching off costs at least 1.3x as much per app",
+      "metric": "costPerApp:no_prompt_caching / costPerApp:shipped",
+      "op": ">=",
+      "value": 1.3
+    },
+    {
+      "id": "volatile_prefix_worse_than_none",
+      "text": "A timestamp ahead of the cached blocks costs more than not caching at all",
+      "metric": "costPerApp:volatile_header_first - costPerApp:no_prompt_caching",
+      "op": ">",
+      "value": 0
+    },
+    {
+      "id": "cache_hit_rate",
+      "text": "At least half of all prompt tokens are cache reads",
+      "metric": "cacheHitRate:shipped",
+      "op": ">=",
+      "value": 0.5
+    },
+    {
+      "id": "contract_matters",
+      "text": "Without a pinned contract, parallel builders lose acceptance (more than 1 point) even with deep tests",
+      "metric": "acceptance:shipped - acceptance:no_contract",
+      "op": ">",
+      "value": 0.01
+    },
+    {
+      "id": "parallel_is_faster",
+      "text": "Running builders one after another takes at least 15% longer (median agent time)",
+      "metric": "agentP50Min:sequential_builders / agentP50Min:shipped",
+      "op": ">=",
+      "value": 1.15
+    },
+    {
+      "id": "retrieval_beats_dump",
+      "text": "Dumping the whole estate into context loses at least 3 acceptance points and costs at least 1.5x",
+      "metric": "acceptance:shipped - acceptance:full_estate_dump",
+      "op": ">=",
+      "value": 0.03,
+      "and": {
+        "metric": "costPerApp:full_estate_dump / costPerApp:shipped",
+        "op": ">=",
+        "value": 1.5
+      }
+    },
+    {
+      "id": "pinned_compaction",
+      "text": "A free-text summary instead of a pinned ledger makes agents re-derive at least one decision per app",
+      "metric": "forgottenPerApp:naive_compaction",
+      "op": ">=",
+      "value": 1.0
+    },
+    {
+      "id": "policy_gate_needed",
+      "text": "Without the policy-as-code gate, violations reach production in more than 0.5% of apps",
+      "metric": "violationRate:no_policy_gate",
+      "op": ">",
+      "value": 0.005
+    },
+    {
+      "id": "checkpoints_save_spend",
+      "text": "Without checkpoints, crashed sessions waste at least twice the spend",
+      "metric": "wastedUsdPer100:no_checkpoint / wastedUsdPer100:shipped",
+      "op": ">=",
+      "value": 2
+    },
+    {
+      "id": "questions_help",
+      "text": "Asking the requester about vague thresholds adds at least 1 acceptance point",
+      "metric": "acceptance:shipped - acceptance:no_clarifying_questions",
+      "op": ">=",
+      "value": 0.01
+    },
+    {
+      "id": "strong_builders_not_worth_it",
+      "text": "Stronger builder models add under 3 acceptance points at 50%+ more cost",
+      "metric": "acceptance:strong_builders - acceptance:shipped",
+      "op": "<",
+      "value": 0.03,
+      "and": {
+        "metric": "costPerApp:strong_builders / costPerApp:shipped",
+        "op": ">=",
+        "value": 1.5
+      }
+    },
+    {
+      "id": "gate_moves_hold",
+      "text": "Every move the gate shipped on dev also improves the held-out objective",
+      "metric": "gateMovesHurtOnHeldout",
+      "op": "=",
+      "value": 0
+    }
+  ]
+}

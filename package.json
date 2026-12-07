@@ -1,0 +1,22 @@
+{
+  "name": "request-to-app-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lab:dev": "tsx src/cli.ts dev",
+    "lab:hillclimb": "tsx src/cli.ts hillclimb",
+    "lab:heldout": "tsx src/cli.ts heldout",
+    "lab:readme": "tsx src/cli.ts readme",
+    "serve": "tsx src/service/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.0"
+  }
+}

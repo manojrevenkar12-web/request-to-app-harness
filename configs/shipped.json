@@ -1,0 +1,26 @@
+{
+  "name": "shipped",
+  "topology": "staged",
+  "parallelBuilders": true,
+  "contract": true,
+  "layout": "cache_aware",
+  "warmCache": true,
+  "retrieval": "targeted",
+  "retrievalK": 4,
+  "compaction": "pinned",
+  "compactAt": 24000,
+  "fixBudget": 3,
+  "testDepth": 2,
+  "testShards": 3,
+  "clarifyThreshold": 0.7,
+  "policyGate": true,
+  "reviewer": true,
+  "checkpoint": true,
+  "tiers": {
+    "proposal": "strong",
+    "architect": "strong",
+    "builder": "fast",
+    "reviewer": "strong",
+    "single": "strong"
+  }
+}

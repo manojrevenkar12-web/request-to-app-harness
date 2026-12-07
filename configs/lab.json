@@ -1,0 +1,72 @@
+{
+  "devSeeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "heldoutSeeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "requestsPerSeed": 35,
+  "objective": {
+    "costWeight": 0.05,
+    "questionWeight": 0.03,
+    "agentMinuteWeight": 0.004,
+    "note": "per app: accepted (0/1) - 0.05 x cost in USD - 0.03 x questions to the requester - 0.004 x agent minutes"
+  },
+  "gate": {
+    "bootstrapResamples": 2000,
+    "lowerQuantile": 0.025,
+    "maxViolationIncrease": 0.005,
+    "maxP95AgentSecondsRatio": 1.2,
+    "note": "p95 agent time is held within 1.2x of the starting config's, not the incumbent's, so it cannot creep"
+  },
+  "hillclimb": {
+    "maxRounds": 8,
+    "knobs": {
+      "retrievalK": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "compactAt": [
+        16000,
+        24000,
+        40000,
+        64000
+      ],
+      "fixBudget": [
+        1,
+        2,
+        3
+      ],
+      "testDepth": [
+        1,
+        2
+      ],
+      "clarifyThreshold": [
+        0.5,
+        0.55,
+        0.6,
+        0.7
+      ],
+      "builderTier": [
+        "fast",
+        "strong"
+      ],
+      "testShards": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}
