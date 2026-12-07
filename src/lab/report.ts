@@ -4,6 +4,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { BuildResult } from "../harness/build.ts";
 import { readJson, root, type Summary } from "./eval.ts";
+import { makeRequests } from "../world/requests.ts";
 
 const P = (rel: string) => new URL(rel, root);
 const pct = (x: number, d = 1) => `${(100 * x).toFixed(d)}%`;
@@ -119,6 +120,7 @@ function fmtClaim(c: Heldout["claims"][number]) {
   const v = c.observed;
   if (c.metric.includes(" / ")) return `${v.toFixed(2)}×${c.observedAnd !== undefined ? `, ${c.observedAnd.toFixed(2)}×` : ""}`;
   if (c.metric.startsWith("gate")) return String(v);
+  if (c.metric.startsWith("forgottenPerApp")) return `${v.toFixed(2)} per app`;
   if (c.metric.includes("costPerApp") && c.metric.includes(" - ")) return `${signed(v, 2)} $`;
   const s = c.metric.includes(" - ") ? `${pts(v)} pts` : pct(v);
   return c.observedAnd !== undefined ? `${s}, ${c.observedAnd.toFixed(2)}× cost` : s;
@@ -210,7 +212,13 @@ export function showcase(named: Record<string, BuildResult[]>, ids: string[]) {
 export function writeConsoleData() {
   const h = readJson<Heldout>("results/heldout.json");
   const dev = readJson<Dev>("results/dev.json");
-  const traces = readJson<unknown>("results/traces.json");
+  const traces = readJson<Record<string, { requestId: string }[]>>("results/traces.json");
+  const ids = new Set(Object.values(traces).flatMap((rs) => rs.map((r) => r.requestId)));
+  const requests: Record<string, string> = {};
+  for (const id of ids) {
+    const seed = Number(id.match(/^s(\d+)-/)![1]);
+    requests[id] = makeRequests(seed, Number(id.slice(-3)) + 1).find((r) => r.id === id)!.text;
+  }
   mkdirSync(P("web/public/data/"), { recursive: true });
-  writeFileSync(P("web/public/data/report.json"), JSON.stringify({ heldout: h, dev: { apps: dev.apps, hillclimb: { gate: dev.hillclimb.gate } }, traces }) + "\n");
+  writeFileSync(P("web/public/data/report.json"), JSON.stringify({ heldout: h, dev: { apps: dev.apps, hillclimb: { gate: dev.hillclimb.gate } }, traces, requests }) + "\n");
 }

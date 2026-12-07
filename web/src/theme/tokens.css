@@ -1,0 +1,29 @@
+/* One planning-board palette. Colour encodes what kind of work a bar is, nothing else. */
+:root {
+  --ink: #17202b;
+  --ink-2: #4a5562;
+  --ink-3: #7a8591;
+  --paper: #f3f5f2;
+  --sheet: #ffffff;
+  --rule: #d5dad3;
+  --rule-soft: #e6e9e4;
+
+  --call: #2b54c9; /* model call, uncached input */
+  --call-cached: #a9bcf2; /* share of the call read from cache */
+  --tool: #66737f; /* sandbox tests, deploy, gates */
+  --wait: #b7791f; /* waiting on a person */
+  --fault: #b4302a; /* retry or crash */
+  --good: #1f7a4c;
+  --bad: #b4302a;
+
+  --font: "Public Sans", system-ui, sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-4: 2.75rem;
+
+  --radius: 3px;
+  --gap: 1rem;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}

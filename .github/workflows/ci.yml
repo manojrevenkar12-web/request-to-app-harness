@@ -1,0 +1,54 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: README and console data are generated, not hand-edited
+        run: npx tsx src/cli.ts readme && git diff --exit-code README.md web/public/data/report.json
+      - name: Held-out refuses a second run
+        run: "! npx tsx src/cli.ts heldout"
+
+  reproduce-dev:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Dev study and both hillclimbs reproduce byte for byte
+        run: npx tsx src/cli.ts dev && git diff --exit-code results/dev.json configs/shipped.json configs/mean_rule_final.json
+
+  web:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: web/package-lock.json }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  service-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t request-to-app-harness .
+      - name: Service answers
+        run: |
+          docker run -d -p 8080:8080 --name svc request-to-app-harness
+          for i in $(seq 1 30); do curl -sf localhost:8080/health && break; sleep 1; done
+          curl -sf -X POST localhost:8080/requests -d '{"seed":101,"index":0}' | grep -q '"accepted"'
+          curl -sf localhost:8080/metrics | grep -q 'harness_apps_built_total 1'
