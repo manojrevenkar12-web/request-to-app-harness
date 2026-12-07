@@ -1,0 +1,976 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "apps": 175,
+  "lock": {
+    "devHash": "71d9a4187d3339da",
+    "shippedHash": "155dfeb193a151ed",
+    "forced": null
+  },
+  "summaries": {
+    "single_agent": {
+      "design": "single_agent",
+      "apps": 175,
+      "acceptance": 0.188571,
+      "violationRate": 0.097143,
+      "piiLeakRate": 0.08,
+      "unapprovedWriteRate": 0.04,
+      "brokenRate": 0.04,
+      "rowF1": 0.334868,
+      "costPerApp": 5.224587,
+      "costPerAccepted": 27.706142,
+      "leadP50Min": 11.306287,
+      "agentP50Min": 11.279218,
+      "agentP95Min": 15.579726,
+      "cacheHitRate": 0,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0.308571,
+      "retriesPerApp": 0.52,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 2.077851,
+      "peakContextP95": 106000,
+      "objective": -0.12549
+    },
+    "single_agent_cached": {
+      "design": "single_agent_cached",
+      "apps": 175,
+      "acceptance": 0.217143,
+      "violationRate": 0.097143,
+      "piiLeakRate": 0.08,
+      "unapprovedWriteRate": 0.04,
+      "brokenRate": 0.04,
+      "rowF1": 0.360116,
+      "costPerApp": 2.389163,
+      "costPerAccepted": 11.002725,
+      "leadP50Min": 8.379389,
+      "agentP50Min": 8.35257,
+      "agentP95Min": 11.957787,
+      "cacheHitRate": 0.717731,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0.337143,
+      "retriesPerApp": 0.52,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.963924,
+      "peakContextP95": 106090,
+      "objective": 0.056854
+    },
+    "pipeline_v0": {
+      "design": "pipeline_v0",
+      "apps": 175,
+      "acceptance": 0.394286,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.578537,
+      "costPerApp": 0.97846,
+      "costPerAccepted": 2.481601,
+      "leadP50Min": 8.98032,
+      "agentP50Min": 8.747981,
+      "agentP95Min": 11.940304,
+      "cacheHitRate": 0.565503,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.537143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.232211,
+      "peakContextP95": 46430,
+      "objective": 0.304259
+    },
+    "harness_v0": {
+      "design": "harness_v0",
+      "apps": 175,
+      "acceptance": 0.394286,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.578537,
+      "costPerApp": 0.97846,
+      "costPerAccepted": 2.481601,
+      "leadP50Min": 7.237499,
+      "agentP50Min": 6.97695,
+      "agentP95Min": 8.974929,
+      "cacheHitRate": 0.565503,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.857143,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.232211,
+      "peakContextP95": 46430,
+      "objective": 0.312832
+    },
+    "shipped": {
+      "design": "shipped",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.071022,
+      "costPerAccepted": 1.301589,
+      "leadP50Min": 7.303573,
+      "agentP50Min": 7.134496,
+      "agentP95Min": 9.679884,
+      "cacheHitRate": 0.560259,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.891429,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.219728,
+      "peakContextP95": 46430,
+      "objective": 0.735364
+    },
+    "mean_rule_final": {
+      "design": "mean_rule_final",
+      "apps": 175,
+      "acceptance": 0.857143,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.910233,
+      "costPerApp": 1.006212,
+      "costPerAccepted": 1.173914,
+      "leadP50Min": 7.079859,
+      "agentP50Min": 6.800889,
+      "agentP95Min": 9.598865,
+      "cacheHitRate": 0.629026,
+      "questionsPerApp": 0.194286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.723404,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.897143,
+      "crashes": 11,
+      "restarts": 0,
+      "wastedUsdPer100": 0.146216,
+      "peakContextP95": 35730,
+      "objective": 0.773009
+    },
+    "volatile_header_first": {
+      "design": "volatile_header_first",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.929621,
+      "costPerAccepted": 2.345025,
+      "leadP50Min": 7.883169,
+      "agentP50Min": 7.753067,
+      "agentP95Min": 10.524016,
+      "cacheHitRate": 0.005592,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.874286,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.407862,
+      "peakContextP95": 46340,
+      "objective": 0.690072
+    },
+    "no_prompt_caching": {
+      "design": "no_prompt_caching",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.595151,
+      "costPerAccepted": 1.938552,
+      "leadP50Min": 7.883169,
+      "agentP50Min": 7.753067,
+      "agentP95Min": 10.524016,
+      "cacheHitRate": 0,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.874286,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.340971,
+      "peakContextP95": 46340,
+      "objective": 0.70678
+    },
+    "no_contract": {
+      "design": "no_contract",
+      "apps": 175,
+      "acceptance": 0.817143,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.897394,
+      "costPerApp": 0.995788,
+      "costPerAccepted": 1.218622,
+      "leadP50Min": 6.798895,
+      "agentP50Min": 6.471192,
+      "agentP95Min": 9.646088,
+      "cacheHitRate": 0.539752,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.914286,
+      "crashes": 18,
+      "restarts": 0,
+      "wastedUsdPer100": 0.311921,
+      "peakContextP95": 45870,
+      "objective": 0.735843
+    },
+    "full_estate_dump": {
+      "design": "full_estate_dump",
+      "apps": 175,
+      "acceptance": 0.714286,
+      "violationRate": 0.034286,
+      "piiLeakRate": 0.034286,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.817587,
+      "costPerApp": 1.828531,
+      "costPerAccepted": 2.559944,
+      "leadP50Min": 8.385971,
+      "agentP50Min": 8.334657,
+      "agentP95Min": 11.760284,
+      "cacheHitRate": 0.708418,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 1.08,
+      "crashes": 17,
+      "restarts": 0,
+      "wastedUsdPer100": 0.464066,
+      "peakContextP95": 86770,
+      "objective": 0.584289
+    },
+    "naive_compaction": {
+      "design": "naive_compaction",
+      "apps": 175,
+      "acceptance": 0.834286,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.897488,
+      "costPerApp": 1.079668,
+      "costPerAccepted": 1.294123,
+      "leadP50Min": 7.638574,
+      "agentP50Min": 7.364004,
+      "agentP95Min": 10.137659,
+      "cacheHitRate": 0.572865,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 1.994286,
+      "retriesPerApp": 0.891429,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.227642,
+      "peakContextP95": 46030,
+      "objective": 0.745456
+    },
+    "no_clarifying_questions": {
+      "design": "no_clarifying_questions",
+      "apps": 175,
+      "acceptance": 0.754286,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.881087,
+      "costPerApp": 1.070964,
+      "costPerAccepted": 1.419838,
+      "leadP50Min": 7.187329,
+      "agentP50Min": 7.187329,
+      "agentP95Min": 9.679884,
+      "cacheHitRate": 0.561137,
+      "questionsPerApp": 0,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.891429,
+      "crashes": 14,
+      "restarts": 0,
+      "wastedUsdPer100": 0.260507,
+      "peakContextP95": 46430,
+      "objective": 0.671175
+    },
+    "no_policy_gate": {
+      "design": "no_policy_gate",
+      "apps": 175,
+      "acceptance": 0.788571,
+      "violationRate": 0.04,
+      "piiLeakRate": 0.028571,
+      "unapprovedWriteRate": 0.011429,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.070787,
+      "costPerAccepted": 1.357883,
+      "leadP50Min": 7.230729,
+      "agentP50Min": 7.067829,
+      "agentP95Min": 9.613218,
+      "cacheHitRate": 0.560168,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.874286,
+      "crashes": 15,
+      "restarts": 0,
+      "wastedUsdPer100": 0.311614,
+      "peakContextP95": 46430,
+      "objective": 0.701383
+    },
+    "no_reviewer": {
+      "design": "no_reviewer",
+      "apps": 175,
+      "acceptance": 0.794286,
+      "violationRate": 0.051429,
+      "piiLeakRate": 0.051429,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.008188,
+      "costPerAccepted": 1.269302,
+      "leadP50Min": 7.034186,
+      "agentP50Min": 6.858238,
+      "agentP95Min": 9.406307,
+      "cacheHitRate": 0.565062,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.862857,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.219728,
+      "peakContextP95": 46430,
+      "objective": 0.710999
+    },
+    "no_checkpoint": {
+      "design": "no_checkpoint",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.07233,
+      "costPerAccepted": 1.303178,
+      "leadP50Min": 7.303573,
+      "agentP50Min": 7.158361,
+      "agentP95Min": 9.932858,
+      "cacheHitRate": 0.564218,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.885714,
+      "crashes": 14,
+      "restarts": 14,
+      "wastedUsdPer100": 1.040591,
+      "peakContextP95": 46430,
+      "objective": 0.735094
+    },
+    "sequential_builders": {
+      "design": "sequential_builders",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.071022,
+      "costPerAccepted": 1.301589,
+      "leadP50Min": 9.422919,
+      "agentP50Min": 8.934489,
+      "agentP95Min": 12.62003,
+      "cacheHitRate": 0.560259,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.571429,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.219728,
+      "peakContextP95": 46430,
+      "objective": 0.727077
+    },
+    "no_cache_warmup": {
+      "design": "no_cache_warmup",
+      "apps": 175,
+      "acceptance": 0.822857,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.896759,
+      "costPerApp": 1.074358,
+      "costPerAccepted": 1.305643,
+      "leadP50Min": 7.303573,
+      "agentP50Min": 7.134496,
+      "agentP95Min": 9.904372,
+      "cacheHitRate": 0.55706,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.914286,
+      "crashes": 13,
+      "restarts": 0,
+      "wastedUsdPer100": 0.226825,
+      "peakContextP95": 46430,
+      "objective": 0.735186
+    },
+    "strong_builders": {
+      "design": "strong_builders",
+      "apps": 175,
+      "acceptance": 0.84,
+      "violationRate": 0,
+      "piiLeakRate": 0,
+      "unapprovedWriteRate": 0,
+      "brokenRate": 0,
+      "rowF1": 0.907998,
+      "costPerApp": 2.058844,
+      "costPerAccepted": 2.451005,
+      "leadP50Min": 9.166199,
+      "agentP50Min": 8.878708,
+      "agentP95Min": 12.009165,
+      "cacheHitRate": 0.557422,
+      "questionsPerApp": 0.154286,
+      "unneededQuestionsPerApp": 0,
+      "clarifyRecall": 0.574468,
+      "forgottenPerApp": 0,
+      "retriesPerApp": 0.845714,
+      "crashes": 12,
+      "restarts": 0,
+      "wastedUsdPer100": 0.40445,
+      "peakContextP95": 46430,
+      "objective": 0.695729
+    }
+  },
+  "moves": {
+    "gate": [
+      {
+        "knob": "fixBudget",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.106054,
+          "lo": 0.066015,
+          "hi": 0.151703
+        },
+        "heldout": {
+          "mean": 0.173592,
+          "lo": 0.116871,
+          "hi": 0.230104
+        },
+        "heldoutAcceptanceDelta": 0.177143,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "testShards",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.003513,
+          "lo": 0.003353,
+          "hi": 0.003679
+        },
+        "heldout": {
+          "mean": 0.003782,
+          "lo": 0.003574,
+          "hi": 0.003991
+        },
+        "heldoutAcceptanceDelta": 0,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "testDepth",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.193539,
+          "lo": 0.136498,
+          "hi": 0.255249
+        },
+        "heldout": {
+          "mean": 0.233403,
+          "lo": 0.165428,
+          "hi": 0.301559
+        },
+        "heldoutAcceptanceDelta": 0.24,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "testShards",
+        "from": 2,
+        "to": 3,
+        "dev": {
+          "mean": 0.002229,
+          "lo": 0.00213,
+          "hi": 0.002324
+        },
+        "heldout": {
+          "mean": 0.002308,
+          "lo": 0.002205,
+          "hi": 0.0024
+        },
+        "heldoutAcceptanceDelta": 0,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "fixBudget",
+        "from": 2,
+        "to": 3,
+        "dev": {
+          "mean": 0.032234,
+          "lo": 0.009323,
+          "hi": 0.060746
+        },
+        "heldout": {
+          "mean": 0.009446,
+          "lo": -0.018534,
+          "hi": 0.037832
+        },
+        "heldoutAcceptanceDelta": 0.011429,
+        "agrees": true,
+        "hurt": false
+      }
+    ],
+    "mean": [
+      {
+        "knob": "testDepth",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.11598,
+          "lo": 0.070357,
+          "hi": 0.167138
+        },
+        "heldout": {
+          "mean": 0.21292,
+          "lo": 0.149872,
+          "hi": 0.275781
+        },
+        "heldoutAcceptanceDelta": 0.222857,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "fixBudget",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.178887,
+          "lo": 0.122479,
+          "hi": 0.240509
+        },
+        "heldout": {
+          "mean": 0.189337,
+          "lo": 0.132329,
+          "hi": 0.251175
+        },
+        "heldoutAcceptanceDelta": 0.194286,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "fixBudget",
+        "from": 2,
+        "to": 3,
+        "dev": {
+          "mean": 0.031726,
+          "lo": 0.008802,
+          "hi": 0.060237
+        },
+        "heldout": {
+          "mean": 0.009043,
+          "lo": -0.018821,
+          "hi": 0.037383
+        },
+        "heldoutAcceptanceDelta": 0.011429,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "retrievalK",
+        "from": 4,
+        "to": 5,
+        "dev": {
+          "mean": 0.010434,
+          "lo": -0.024672,
+          "hi": 0.045164
+        },
+        "heldout": {
+          "mean": -0.000433,
+          "lo": -0.028956,
+          "hi": 0.023615
+        },
+        "heldoutAcceptanceDelta": 0,
+        "agrees": false,
+        "hurt": true
+      },
+      {
+        "knob": "compactAt",
+        "from": 24000,
+        "to": 16000,
+        "dev": {
+          "mean": 0.021573,
+          "lo": 0.004267,
+          "hi": 0.044381
+        },
+        "heldout": {
+          "mean": 0.028816,
+          "lo": 0.010875,
+          "hi": 0.052599
+        },
+        "heldoutAcceptanceDelta": 0.022857,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "clarifyThreshold",
+        "from": 0.7,
+        "to": 0.6,
+        "dev": {
+          "mean": 0.010148,
+          "lo": -0.001455,
+          "hi": 0.027649
+        },
+        "heldout": {
+          "mean": 0.010671,
+          "lo": -0.001025,
+          "hi": 0.028186
+        },
+        "heldoutAcceptanceDelta": 0.011429,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "testShards",
+        "from": 1,
+        "to": 2,
+        "dev": {
+          "mean": 0.00796,
+          "lo": 0.007521,
+          "hi": 0.008398
+        },
+        "heldout": {
+          "mean": 0.007729,
+          "lo": 0.007302,
+          "hi": 0.008143
+        },
+        "heldoutAcceptanceDelta": 0,
+        "agrees": true,
+        "hurt": false
+      },
+      {
+        "knob": "testShards",
+        "from": 2,
+        "to": 3,
+        "dev": {
+          "mean": 0.002153,
+          "lo": 0.002034,
+          "hi": 0.002271
+        },
+        "heldout": {
+          "mean": 0.002093,
+          "lo": 0.001978,
+          "hi": 0.002205
+        },
+        "heldoutAcceptanceDelta": 0,
+        "agrees": true,
+        "hurt": false
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "beats_single_agent",
+      "text": "The shipped harness accepts at least 40 points more apps than one long-context agent",
+      "metric": "acceptance:shipped - acceptance:single_agent",
+      "op": ">=",
+      "value": 0.4,
+      "observed": 0.634286,
+      "held": true
+    },
+    {
+      "id": "cheaper_than_single_agent",
+      "text": "The shipped harness costs at most 30% of the single agent per app",
+      "metric": "costPerApp:shipped / costPerApp:single_agent",
+      "op": "<=",
+      "value": 0.3,
+      "observed": 0.204996,
+      "held": true
+    },
+    {
+      "id": "no_violations",
+      "text": "The shipped harness puts no PII or unapproved writes into production (at most 0.5% of apps)",
+      "metric": "violationRate:shipped",
+      "op": "<=",
+      "value": 0.005,
+      "observed": 0,
+      "held": true
+    },
+    {
+      "id": "single_agent_violates",
+      "text": "The single agent ships a compliance violation in at least 5% of apps",
+      "metric": "violationRate:single_agent",
+      "op": ">=",
+      "value": 0.05,
+      "observed": 0.097143,
+      "held": true
+    },
+    {
+      "id": "hillclimb_gain",
+      "text": "Hillclimbing on the dev suite adds at least 20 acceptance points over the v0 harness",
+      "metric": "acceptance:shipped - acceptance:harness_v0",
+      "op": ">=",
+      "value": 0.2,
+      "observed": 0.428571,
+      "held": true
+    },
+    {
+      "id": "caching_pays",
+      "text": "Turning prompt caching off costs at least 1.3x as much per app",
+      "metric": "costPerApp:no_prompt_caching / costPerApp:shipped",
+      "op": ">=",
+      "value": 1.3,
+      "observed": 1.489373,
+      "held": true
+    },
+    {
+      "id": "volatile_prefix_worse_than_none",
+      "text": "A timestamp ahead of the cached blocks costs more than not caching at all",
+      "metric": "costPerApp:volatile_header_first - costPerApp:no_prompt_caching",
+      "op": ">",
+      "value": 0,
+      "observed": 0.33447,
+      "held": true
+    },
+    {
+      "id": "cache_hit_rate",
+      "text": "At least half of all prompt tokens are cache reads",
+      "metric": "cacheHitRate:shipped",
+      "op": ">=",
+      "value": 0.5,
+      "observed": 0.560259,
+      "held": true
+    },
+    {
+      "id": "contract_matters",
+      "text": "Without a pinned contract, parallel builders lose acceptance (more than 1 point) even with deep tests",
+      "metric": "acceptance:shipped - acceptance:no_contract",
+      "op": ">",
+      "value": 0.01,
+      "observed": 0.005714,
+      "held": false
+    },
+    {
+      "id": "parallel_is_faster",
+      "text": "Running builders one after another takes at least 15% longer (median agent time)",
+      "metric": "agentP50Min:sequential_builders / agentP50Min:shipped",
+      "op": ">=",
+      "value": 1.15,
+      "observed": 1.252294,
+      "held": true
+    },
+    {
+      "id": "retrieval_beats_dump",
+      "text": "Dumping the whole estate into context loses at least 3 acceptance points and costs at least 1.5x",
+      "metric": "acceptance:shipped - acceptance:full_estate_dump",
+      "op": ">=",
+      "value": 0.03,
+      "and": {
+        "metric": "costPerApp:full_estate_dump / costPerApp:shipped",
+        "op": ">=",
+        "value": 1.5
+      },
+      "observed": 0.108571,
+      "observedAnd": 1.707277,
+      "held": true
+    },
+    {
+      "id": "pinned_compaction",
+      "text": "A free-text summary instead of a pinned ledger makes agents re-derive at least one decision per app",
+      "metric": "forgottenPerApp:naive_compaction",
+      "op": ">=",
+      "value": 1,
+      "observed": 1.994286,
+      "held": true
+    },
+    {
+      "id": "policy_gate_needed",
+      "text": "Without the policy-as-code gate, violations reach production in more than 0.5% of apps",
+      "metric": "violationRate:no_policy_gate",
+      "op": ">",
+      "value": 0.005,
+      "observed": 0.04,
+      "held": true
+    },
+    {
+      "id": "checkpoints_save_spend",
+      "text": "Without checkpoints, crashed sessions waste at least twice the spend",
+      "metric": "wastedUsdPer100:no_checkpoint / wastedUsdPer100:shipped",
+      "op": ">=",
+      "value": 2,
+      "observed": 4.735814,
+      "held": true
+    },
+    {
+      "id": "questions_help",
+      "text": "Asking the requester about vague thresholds adds at least 1 acceptance point",
+      "metric": "acceptance:shipped - acceptance:no_clarifying_questions",
+      "op": ">=",
+      "value": 0.01,
+      "observed": 0.068571,
+      "held": true
+    },
+    {
+      "id": "strong_builders_not_worth_it",
+      "text": "Stronger builder models add under 3 acceptance points at 50%+ more cost",
+      "metric": "acceptance:strong_builders - acceptance:shipped",
+      "op": "<",
+      "value": 0.03,
+      "and": {
+        "metric": "costPerApp:strong_builders / costPerApp:shipped",
+        "op": ">=",
+        "value": 1.5
+      },
+      "observed": 0.017143,
+      "observedAnd": 1.922317,
+      "held": true
+    },
+    {
+      "id": "gate_moves_hold",
+      "text": "Every move the gate shipped on dev also improves the held-out objective",
+      "metric": "gateMovesHurtOnHeldout",
+      "op": "=",
+      "value": 0,
+      "observed": 0,
+      "held": true
+    }
+  ],
+  "attribution": {
+    "shipped": {
+      "integration": {
+        "threshold": 4,
+        "field": 6,
+        "interface": 1,
+        "operator": 1,
+        "join": 1
+      },
+      "proposal": {
+        "threshold": 8,
+        "operator": 1
+      },
+      "builder": {
+        "field": 8
+      },
+      "architect": {
+        "interface": 2,
+        "join": 2
+      }
+    },
+    "single_agent": {
+      "single": {
+        "field": 190,
+        "operator": 27,
+        "join": 19,
+        "threshold": 66,
+        "api_version": 7,
+        "value": 22,
+        "mask": 17,
+        "approval": 7,
+        "interface": 16
+      }
+    },
+    "harness_v0": {
+      "integration": {
+        "join": 6,
+        "field": 17,
+        "threshold": 2,
+        "interface": 2
+      },
+      "proposal": {
+        "value": 5,
+        "threshold": 21,
+        "operator": 4
+      },
+      "builder": {
+        "field": 108
+      },
+      "architect": {
+        "interface": 6,
+        "join": 3
+      }
+    }
+  },
+  "byFamily": {
+    "shipped": {
+      "late_po_watch": 0.84,
+      "deal_risk": 0.84,
+      "churn_watch": 0.76,
+      "stale_incident": 0.76,
+      "reorder": 0.96,
+      "new_joiners": 0.8,
+      "supplier_spend": 0.8
+    },
+    "single_agent": {
+      "late_po_watch": 0,
+      "deal_risk": 0.24,
+      "churn_watch": 0.04,
+      "stale_incident": 0.04,
+      "reorder": 0.4,
+      "new_joiners": 0.32,
+      "supplier_spend": 0.28
+    },
+    "harness_v0": {
+      "late_po_watch": 0.28,
+      "deal_risk": 0.2,
+      "churn_watch": 0.32,
+      "stale_incident": 0.32,
+      "reorder": 0.6,
+      "new_joiners": 0.56,
+      "supplier_spend": 0.48
+    }
+  }
+}

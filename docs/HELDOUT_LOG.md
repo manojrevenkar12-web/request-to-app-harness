@@ -6,3 +6,4 @@ recorded here.
 
 | Run | Dev results hash | Shipped config hash | Claims | Note |
 |---|---|---|---|---|
+| held-out run | dev 71d9a4187d3339da | shipped 155dfeb193a151ed | 16/17 claims held | first run |
